@@ -21,7 +21,7 @@ Add more here
 
 
 ```
->git clone https://github.com/xbgmsharp/postgsail.git
+$ git clone https://github.com/xbgmsharp/postgsail.git
 cd postgsail
 cp .env.example .env
 nano .env
@@ -68,11 +68,12 @@ GF_SECURITY_ADMIN_PASSWORD=password
 ```
 
 All of these need to be configured. Step by step:
+```
 # PostgSail ENV Settings
 PGSAIL_AUTHENTICATOR_PASSWORD=password
 PGSAIL_GRAFANA_PASSWORD=password
 PGSAIL_GRAFANA_AUTH_PASSWORD=password
-
+```
 
 POSTGRES_USER
 Come up with a unique username for the database user. This will be used in the docker image when it’s started up. Nothing beyond creating a unique username and password is required here.
@@ -83,7 +84,7 @@ This should be a good password. It will be used for the postgres user above. Aga
 POSTGRES_DB
 This is the name of the database within postgres. Give it a unique name if you like. The schema will be loaded into this database and all data will be stored within it. Since this is used inside the docker image the name really doesn’t matter. (If you plan to run additional databases within the image, then you might care.
 
-
+```
 # PostgSail ENV Settings
 PGSAIL_AUTHENTICATOR_PASSWORD=password
 PGSAIL_GRAFANA_PASSWORD=password
@@ -97,6 +98,7 @@ PGSAIL_EMAIL_SERVER=localhost
 #PGSAIL_TELEGRAM_BOT_TOKEN= Comment if not use
 PGSAIL_APP_URL=http://localhost:8080
 PGSAIL_API_URL=http://localhost:3000
+```
 
 PGSAIL_AUTHENTICATOR_PASSWORD
 This password is used as part of the database access configuration. It’s used as part of the access URI later on. (Put the same password in both lines.)
